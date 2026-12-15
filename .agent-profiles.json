@@ -1,15 +1,17 @@
 {
   "profiles": {
     "claude-code": {
-      "version": "2.3.0",
+      "version": "3.0.0",
       "files": {
-        ".claude/rules/00-working-with-me.md": "37239084eab67cc48fc1197798c04eedaeacda3b"
+        ".claude/rules/00-working-with-me.md": "50b6675d2a7ec1044bda6b586741af5108608981",
+        ".claude/skills/keep-the-record/SKILL.md": "4f8eb8e03724491b712ea834ae2b3a8c9a25ce8e"
       }
     },
     "chatgpt": {
-      "version": "2.3.0",
+      "version": "3.0.0",
       "files": {
-        "AGENTS.md": "b51dd44612941cc86759cae2358e90cc5251c6dd"
+        "AGENTS.md": "cebb6c4a289bf35ce84e6999ba32a54219a42971",
+        ".agents/skills/keep-the-record/SKILL.md": "4f8eb8e03724491b712ea834ae2b3a8c9a25ce8e"
       }
     },
     "cursor": {
