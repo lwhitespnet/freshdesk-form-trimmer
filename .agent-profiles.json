@@ -13,15 +13,6 @@
         "AGENTS.md": "cebb6c4a289bf35ce84e6999ba32a54219a42971",
         ".agents/skills/keep-the-record/SKILL.md": "4f8eb8e03724491b712ea834ae2b3a8c9a25ce8e"
       }
-    },
-    "cursor": {
-      "version": "2.3.0",
-      "files": {
-        ".cursor/agents/implementer.md": "40eab652b6006b7107b44c59a2492f67dd7e694c",
-        ".cursor/agents/senior-engineer.md": "9891f19d1530565a1cd23115abe69f309b071b7d",
-        ".cursor/agents/verifier.md": "57963f1ad2d9ad69230f10d9be550c3cb2c22953",
-        ".cursor/rules/orchestrator.mdc": "365a284bd893bae34b47a83cbedb38b269790555"
-      }
     }
   }
 }
